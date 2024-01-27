@@ -11,3 +11,4 @@ TODO - Examples of database managed sharding
 ### References
 * <https://architecturenotes.co/database-sharding-explained/>
 * <https://aws.amazon.com/what-is/database-sharding/>
+* <https://www.digitalocean.com/community/tutorials/understanding-database-sharding>
