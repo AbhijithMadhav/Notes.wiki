@@ -1,4 +1,4 @@
-Types
+# Types
 * Relational
 * NoSql
   * Document stores
@@ -6,6 +6,23 @@ Types
   * Columnar database
 * Distributed databases
 
+
+# When to use which
+## Functional perspective
+## Relational database
+* When data needs to be joined
+* Avoiding redundancy
+* Strict ACID requirements
+
+# Document store
+when schema of data is liable to be changed 
+
+# Columnar store
+
+# Key-Value store
+When access pattern is know and will not change
+
+# Scaling principles
 Scaling for load(read load) - Replication
 Scaling for data - Sharding
 
